@@ -1,0 +1,11 @@
+dataset:
+  VoiceAssistant-400K:
+    ratio: 1.0
+    type: SQA
+    data_paths:
+      
+
+  VoiceAssistant-400K_text:
+    ratio: 1.0
+    type: SQA_TEXT
+    data_paths:

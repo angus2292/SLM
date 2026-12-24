@@ -1,0 +1,26 @@
+dataset:
+  common_voice_17_0:
+    ratio: 1.0
+    type: ASR
+    data_paths:
+
+  LibriSpeech:
+    ratio: 1.0
+    type: ASR
+    data_paths:
+
+  mls_english:
+    ratio: 1.0
+    type: ASR
+    data_paths:
+
+  peoples_speech:
+    ratio: 1.0
+    type: ASR
+    data_paths:
+
+  voxpopuli:
+    ratio: 1.0
+    type: ASR
+    data_paths:
+      

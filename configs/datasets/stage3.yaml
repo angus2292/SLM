@@ -1,0 +1,49 @@
+dataset:
+  common_voice_17_0:
+    ratio: 1.0
+    type: ASR
+    data_paths:
+
+  LibriSpeech:
+    ratio: 1.0
+    type: ASR
+    data_paths:
+
+  mls_english:
+    ratio: 1.0
+    type: ASR
+    data_paths:
+
+
+  LibriTTS:
+    ratio: 1.0
+    type: TTS
+    data_paths:
+
+  GLOBE_V2:
+    ratio: 1.0
+    type: TTS
+    data_paths:
+
+
+  mls_english:
+    ratio: 1.0
+    type: TTS
+    data_paths:
+
+  atlas-math-sets:
+    ratio: 1.0
+    type: TQA
+    data_paths:
+
+  camel-ai-math:
+    ratio: 1.0
+    type: TQA
+    data_paths:
+
+  databricks-dolly-15k:
+    ratio: 1.0
+    type: TQA
+    data_paths:
+
+  

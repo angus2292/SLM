@@ -1,0 +1,12 @@
+dataset:
+  # aishell_1:
+  #   ratio: 1.0
+  #   type: ASR
+  #   data_paths:
+  #     - testing/test.jsonl
+
+  librispeech:
+    ratio: 1.0
+    type: SQA-BATCH
+    data_paths:
+      - test.jsonl

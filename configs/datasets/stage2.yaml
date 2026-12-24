@@ -1,0 +1,16 @@
+dataset:
+  LibriTTS:
+    ratio: 1.0
+    type: TTS
+    data_paths:
+
+  GLOBE_V2:
+    ratio: 1.0
+    type: TTS
+    data_paths:
+
+
+  mls_english:
+    ratio: 1.0
+    type: TTS
+    data_paths:
